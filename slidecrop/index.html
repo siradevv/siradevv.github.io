@@ -8,6 +8,9 @@
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#f5f4fb">
 <link rel="canonical" href="https://siradevv.github.io/slidecrop/">
+<link rel="alternate" hreflang="en" href="https://siradevv.github.io/slidecrop/">
+<link rel="alternate" hreflang="th" href="https://siradevv.github.io/slidecrop/th/">
+<link rel="alternate" hreflang="x-default" href="https://siradevv.github.io/slidecrop/">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
@@ -87,6 +90,7 @@ header.site{position:sticky;top:0;z-index:10;backdrop-filter:saturate(180%) blur
 .nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;align-items:center}
 .nav ul a{color:var(--muted);text-decoration:none;font-size:15px;font-weight:500}
 .nav ul a:hover{color:var(--text)}
+.nav ul a.lang{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600;background:rgba(255,255,255,.7);font-family:"Noto Sans Thai","Sarabun","Thonburi",sans-serif;line-height:1.6}
 .nav .cta{background:var(--text);color:#fff;padding:8px 14px;border-radius:999px}
 .nav .cta:hover{color:#fff;background:#000}
 
@@ -180,7 +184,8 @@ footer.site{border-top:1px solid var(--line);background:#fff;padding:36px 0;colo
   .showcase{height:560px;max-width:620px;margin:0 auto;width:100%}
 }
 @media (max-width:760px){
-  .nav ul li:not(:last-child){display:none}
+  .nav ul li:not(:last-child):not(.lang-item){display:none}
+  .nav ul{gap:12px}
   .steps{grid-template-columns:1fr}
   .step{display:grid;grid-template-columns:44% 1fr;align-items:end}
   .step .shot{height:250px;padding:22px 14px 0}
@@ -211,6 +216,7 @@ footer.site{border-top:1px solid var(--line);background:#fff;padding:36px 0;colo
       <li><a href="#how">How it works</a></li>
       <li><a href="#why">Why SlideCrop</a></li>
       <li><a href="#faq">FAQ</a></li>
+      <li class="lang-item"><a class="lang" href="th/" hreflang="th" lang="th" aria-label="เวอร์ชันภาษาไทย">ไทย</a></li>
       <li><a class="cta" href="https://apps.apple.com/app/id6759816828">Get the app</a></li>
     </ul>
   </div>
